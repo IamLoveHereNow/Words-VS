@@ -140,7 +140,7 @@ html{scroll-padding:118px 0 24px}
 <body>
 <main id="home" hidden>
   <h1>What Would You Say?</h1>
-  <p>Daft questions for two. Who are you today?</p>
+  <p>Sweet and cheeky questions for two. Who are you today?</p>
   <div class="pair"><button id="be0" aria-pressed="true"></button><button id="be1" aria-pressed="false"></button></div>
   <label>Your name<input id="n0" value="Bear" maxlength="14" autocomplete="off"></label>
   <label>Their name<input id="n1" value="Kitten" maxlength="14" autocomplete="off"></label>
@@ -626,7 +626,15 @@ t: [
 "What could the other one say that would make you instantly suspicious?",
 "What should a hotel never leave on your pillow?",
 "Your boat is clearly about to sink. What's it called?",
-"What's the last thing you'd want to find in your soup?"
+"What's the last thing you'd want to find in your soup?",
+"Finish the sentence: tonight I want to...",
+"Describe our next kiss in three words.",
+"What did you first notice about the other one?",
+"Invent a cheeky new pet name.",
+"What's the most romantic meal you can imagine?",
+"Write the first line of our love song.",
+"What's one thing you can't wait to do together?",
+"What would you whisper right now?"
 ],
 // p: pick for yourself, then guess what the other person picked
 p: [
@@ -661,7 +669,211 @@ p: [
 ["What do you do when a waiter brings the wrong dish?", ["Say so", "Eat it politely", "Eat it happily", "Swap when nobody's looking"]],
 ["Pick a dessert to live inside", ["Tiramisu", "Cheesecake", "Mochi", "Trifle"]],
 ["Your plant is dying. What do you do?", ["Water it", "Talk to it", "Hide it from guests", "Buy an identical one"]],
-["Choose your bedtime", ["Nine, like a grandparent", "Midnight", "Two in the morning", "Whenever the phone falls on my face"]]
+["Choose your bedtime", ["Nine, like a grandparent", "Midnight", "Two in the morning", "Whenever the phone falls on my face"]],
+["What got you banned from the supermarket?", ["Opening the crisps early", "Racing the trolleys", "Arguing with the self-checkout", "Too many free samples"]],
+["Pick your villain name", ["Doctor Crumbs", "The Duvet", "Lady Left-on-Read", "Baron von Snack"]],
+["One food for a whole month", ["Rice", "Pasta", "Bread and butter", "Dumplings"]],
+["What would you be arrested for?", ["Stealing a cat", "Loud chewing", "Singing in public", "Being too good-looking"]],
+["Pick the title of your life story", ["I Was Just Resting My Eyes", "Five More Minutes", "Is Anyone Going to Eat That?", "It Seemed Fine at the Time"]],
+["Which rude animal would you want to chat with?", ["Camel", "Seagull", "Goat", "Swan"]],
+["What's the worst thing to hear from your pilot?", ["Oops", "Is it always this foggy?", "Anyone here a pilot?", "First time for everything"]],
+["Your restaurant fails in one day. What did it serve?", ["Only soup, only forks", "Cold toast", "Mystery stew", "Everything on a stick"]],
+["Midnight, fridge door open. What are you eating?", ["Cheese, straight up", "Cold leftovers", "Something sweet", "Just looking"]],
+["Your statue is holding what?", ["A phone", "A sandwich", "A pillow", "A tiny umbrella"]],
+["You're a ghost. How do you annoy people?", ["Hide one sock", "Turn the wifi off", "Breathe on mirrors", "Rearrange the spices"]],
+["You win a lifetime supply of what?", ["Left gloves", "Tiny spoons", "Soy sauce sachets", "Tape that doesn't stick"]],
+["Which job gets you fired before lunch?", ["Librarian", "Surgeon", "Food taster", "Security guard"]],
+["Which object at home secretly hates you?", ["The printer", "The alarm clock", "The shower tap", "The bathroom scales"]],
+["You're an hour late. What's your excuse?", ["Traffic, probably", "I lay down for a second", "I was being chased", "I said later, not when"]],
+["What does your own perfume smell of?", ["Fresh bread", "Clean laundry", "Garlic and power", "Mild panic"]],
+["Monday needs a new name", ["Oh No Day", "Sunday Again", "The Bad One", "Soup Day"]],
+["What does your parrot repeat in front of guests?", ["Who ate it?", "Are they gone yet?", "I'm not crying", "Five more minutes"]],
+["You rule the world. What's your first law?", ["Naps for all", "No talking before coffee", "Free dessert", "Slow walkers get fined"]],
+["What's in your secret room?", ["Snacks", "A very good bed", "My evil plans", "All the missing socks"]],
+["What are you wearing into the wrestling ring?", ["A dressing gown", "Head to toe sequins", "A bin bag, with confidence", "Slippers and a crown"]],
+["Which ice cream would you still finish?", ["Garlic", "Fish and chips", "Mustard", "Wet dog"]],
+["What are you like when you're hungry?", ["Silent and dangerous", "Weepy", "Bossy", "Perfectly normal, WHY?"]],
+["A lazy genie grants one tiny wish", ["Warm socks for ever", "Never lose a pen", "Perfect toast", "Green traffic lights"]],
+["What are you world champion of?", ["Overthinking", "Napping", "Finding the best bit of the menu", "Losing things I was just holding"]],
+["Zombies are coming. What do you grab?", ["The snacks", "The phone charger", "A frying pan", "The other one, as a shield"]],
+["What does the sign on your bedroom door say?", ["Do not disturb", "Bring food", "Beware of the hair", "Closed until further notice"]],
+["What's your cooking show called?", ["Is It Meant to Smoke?", "Just Add Cheese", "Burnt but Loved", "Pinch of Panic"]],
+["What makes you walk out of a restaurant?", ["Sticky table", "Rude waiter", "No photos of the food", "Nothing, I'm hungry"]],
+["Aliens land in your kitchen. What do you feed them?", ["Toast", "Spicy noodles", "Whatever's oldest", "A nice cup of tea"]],
+["What's your most useless talent?", ["Falling asleep anywhere", "Opening bags quietly", "Remembering old adverts", "Walking into tables"]],
+["You wake up as furniture. Which piece?", ["A wobbly table", "A bean bag", "A fancy lamp", "The chair with clothes on it"]],
+["The food is awful and the waiter asks. You say?", ["Lovely, thank you", "The truth, gently", "The truth, loudly", "I hide it in a napkin"]],
+["What's the first rule of your house?", ["Shoes off", "Don't touch my cup", "No talking before nine", "Feed me first"]],
+["You have an elephant for one afternoon", ["Drive-through", "Car wash", "Visit the neighbours", "Just hold its trunk and cry"]],
+["Pick your rubbish superpower", ["Flying, one inch high", "Talking to bread", "Invisible when alone", "Super speed, only sitting down"]],
+["Which tiny thing makes you far too angry?", ["Loud chewing", "Slow walkers", "Wet sleeves", "Cupboards left open"]],
+["What do you really do in \"five minutes\"?", ["Start getting ready", "Fall asleep", "Scroll", "Actually take five minutes"]],
+["What does it say on your mug?", ["Don't", "World's Okayest Human", "This Might Be Soup", "Property of Someone Else"]],
+["Which snack would you fight a stranger for?", ["Crisps", "Chocolate", "The last dumpling", "Warm bread"]],
+["Your boat is clearly sinking. What's it called?", ["Unsinkable Two", "Mostly Dry", "Soggy Bottom", "This Is Fine"]],
+["What's the last thing you want in your soup?", ["A plaster", "A tooth", "Another, smaller soup", "Eye contact"]],
+["How do you eat noodles?", ["Loudly and proudly", "Neatly, somehow", "With a splash zone", "Chopsticks for show, fork for speed"]],
+["What's your job in the kitchen?", ["Head chef", "Taster", "Washing up", "Standing in the way"]],
+["Pick your street food", ["Dumplings", "Skewers", "Something fried", "One of each"]],
+["Which breakfast crime is worst?", ["Soggy cereal", "Burnt toast", "Cold eggs", "No breakfast"]],
+["How spicy do you go?", ["Mild and proud", "Medium", "I cry but carry on", "Bring the whole bottle"]],
+["What's your cake strategy?", ["Corner piece", "The biggest one", "Icing only", "A sliver, five times"]],
+["Someone reaches for your food. You...", ["Share happily", "Growl", "Offer the worst bit", "Remember it for ever"]],
+["What does your perfect picnic have?", ["Proper plates", "Too much cheese", "A long nap", "No wasps, thank you"]],
+["How do you order in a new restaurant?", ["The usual thing", "The strangest thing", "Whatever they're having", "I studied the menu last night"]],
+["Pick a drink that sums you up", ["Strong coffee", "Bubble tea", "Warm milk", "Something with an umbrella"]],
+["The recipe says one clove of garlic. You use", ["One", "Four", "The whole bulb", "What recipe?"]],
+["What do you do with leftovers?", ["Proud second dinner", "Forget them for ever", "Turn them into something odd", "There are no leftovers"]],
+["Which kitchen gadget are you?", ["Loud blender", "Slow cooker", "Toaster, pops up angry", "The drawer nobody can open"]],
+["Pick a wall colour for the living room", ["Soft green", "Warm cream", "Brave pink", "Black, like my mood"]],
+["How many cushions is too many?", ["Two", "Six", "Twenty", "There is no such number"]],
+["What's hiding under your bed?", ["Dust", "Suitcases", "Lost snacks", "I don't look"]],
+["Guests arrive in ten minutes. You...", ["Clean everything", "Shove it in a cupboard", "Light a candle and hope", "Turn the lights off and hide"]],
+["Pick one ridiculous thing for the living room", ["An indoor swing", "A fireman's pole", "A snack fountain", "A throne"]],
+["What does your dream bath have?", ["Bubbles to the ceiling", "A snack tray", "Total silence", "A rubber duck army"]],
+["Which house noise is the scariest?", ["A drip", "A creak upstairs", "The fridge talking", "Sudden silence"]],
+["What's your bedside table like?", ["One neat book", "Seven glasses of water", "Cables and crumbs", "What table?"]],
+["Pick a front door", ["Bright yellow", "Round, like a burrow", "Secret bookcase", "One that locks itself, please"]],
+["Who do the plants in your house trust?", ["Me completely", "Nobody", "The rain", "They're plastic"]],
+["What do you do in a furniture shop?", ["Test every bed", "Buy one candle", "Get lost", "Eat in the café"]],
+["You're on holiday. What's first?", ["Food", "Bed", "Beach", "Three hundred photos"]],
+["What kind of suitcase packer are you?", ["List and cubes", "Night before", "Sit on it to close it", "Forgot the trousers"]],
+["Which seat on the plane?", ["Window", "Aisle", "Nearest the food", "The pilot's lap"]],
+["What do you do on a long flight?", ["Sleep at once", "Four films", "Eat everything", "Stare at the little plane map"]],
+["What do you lose first on holiday?", ["Sunglasses", "Hotel key", "Patience", "The other one"]],
+["Pick a holiday disaster", ["Rain all week", "Lost luggage", "Seagull attack", "Matching outfits"]],
+["It's raining. What's the plan?", ["Blanket and film", "Dance in it", "Cook something", "Complain all day"]],
+["What's your dance move?", ["The shoulder wiggle", "The confident spin", "The slow shuffle", "Arms only"]],
+["You hear your own voice recorded. You...", ["Love it", "Leave the country", "Deny it's me", "Play it again"]],
+["How many alarms do you set?", ["One", "Three", "Nine, each ruder", "I just wake up"]],
+["What's your camera roll full of?", ["Food", "Selfies", "Screenshots", "The same cat"]],
+["How do you reply to messages?", ["In seconds", "In my head only", "All voice notes", "Three days, \"sorry just saw this\""]],
+["What do you say when you've stopped listening?", ["Mmm", "Really?", "That's crazy", "Wait, start again"]],
+["What do you do when you're ill?", ["Carry on bravely", "Announce my final wishes", "Sleep for two days", "Search my symptoms and panic"]],
+["How do you get into cold water?", ["Jump straight in", "One toe an hour", "Get pushed", "I watch from a towel"]],
+["Pick a hat for life", ["Beret", "Straw hat", "Chef's hat", "Traffic cone"]],
+["Who plays you in the film?", ["Someone very beautiful", "A puppet", "A penguin", "Me, obviously"]],
+["Pick your theme music", ["Big trumpets", "Smooth jazz", "One sad violin", "Circus music"]],
+["What animal is your mood today?", ["Sleepy cat", "Excited puppy", "Suspicious owl", "Damp pigeon"]],
+["You can be invisible for one hour", ["Free food", "Prank the other one", "Listen to gossip", "Nap where nobody finds me"]],
+["What's your weapon in a pillow fight?", ["Speed", "Surprise", "Tickling", "Tears"]],
+["Pick a tiny pet", ["Pocket elephant", "Thumb-sized bear", "Teacup cow", "Mini giraffe"]],
+["Pick a creature to guard the fridge", ["Dragon", "Grumpy goose", "Very strict nun", "The kitten"]],
+["What do you do when someone sings badly?", ["Join in", "Clap politely", "Film it", "Leave the building"]],
+["What's your first move in a haunted house?", ["Say hello", "Run", "Push the other one forward", "Judge the curtains"]],
+["How do you apologise?", ["Properly, with words", "With food", "With a silly face", "I was right, though"]],
+["What wins you over at once?", ["Food", "A good joke", "A compliment", "Being left alone"]],
+["What's your secret weakness?", ["Baby animals", "Fresh bread", "Sad music", "Being tickled"]],
+["How do you watch a scary film?", ["Through my fingers", "Laughing", "Asleep", "From another room"]],
+["What do you do with a spare hour?", ["Sleep", "Tidy one drawer", "Snack and scroll", "Start a big project and stop"]],
+["Pick a robot helper's one job", ["Cooking", "Massages", "Answering messages", "Finding my keys"]],
+["What's in your survival bag?", ["Chocolate", "Lip balm", "Seven chargers", "A smaller, cuter bag"]],
+["Pick a silly way to travel to work", ["Hot air balloon", "Giant slide", "Carried by ducks", "Cannon"]],
+["How do you like to be woken up?", ["Soft kisses", "Breakfast smells", "A slow cuddle", "Something much naughtier"]],
+["Where do you most like to be kissed?", ["Lips", "Neck", "Forehead", "I'll show you"]],
+["What's your favourite kind of kiss?", ["Slow and long", "Quick and stolen", "The one that starts something", "A hundred tiny ones"]],
+["What's the first thing you'll do when we're together again?", ["The longest hug", "Kiss before hello", "Go straight to food", "Lock the door"]],
+["Pick our perfect Sunday", ["Never leave the bed", "Long brunch", "Wander hand in hand", "Cook together, slowly"]],
+["What should I wear to drive you wild?", ["Your shirt", "Something silky", "Just perfume", "A smile and nothing else"]],
+["Pick a massage", ["Shoulders", "Feet", "Back, slowly", "It never stays a massage"]],
+["How do you flirt?", ["With my eyes", "With terrible jokes", "Shamelessly", "By stealing your food"]],
+["What melts you every time?", ["Your laugh", "Your voice at night", "Your hands", "The way you look at me"]],
+["Pick a pet name for tonight", ["Darling", "Trouble", "Gorgeous", "Boss"]],
+["Which part of the cuddle do you want?", ["Big spoon", "Little spoon", "On top like a blanket", "Face to face"]],
+["Pick a room for a surprise kiss", ["Kitchen", "Hallway", "Shower", "Every single one"]],
+["What's the best thing to feed each other?", ["Strawberries", "Chocolate", "Noodles", "Anything, with no hands"]],
+["What makes a date perfect?", ["Candles", "Good food", "Lots of laughing", "Not making it to dessert"]],
+["How do we dance in the kitchen?", ["Slow and close", "Silly and loud", "Very badly", "Until dinner burns"]],
+["What's my best feature?", ["Eyes", "Smile", "Bum", "I need another look"]],
+["Pick a bath for two", ["Bubbles and candles", "Wine and music", "Very little space, perfect", "We flood the bathroom"]],
+["You get one slow dance. Which song style?", ["Old soul", "Soft jazz", "A cheesy love song", "Whatever keeps you close"]],
+["What's your favourite compliment?", ["You're beautiful", "You're so funny", "You smell amazing", "Come here"]],
+["What would you whisper in my ear?", ["I love you", "You look delicious", "Let's go home", "Guess what I'm wearing"]],
+["Pick a cheeky dare", ["Kiss me in the lift", "Text me something naughty", "Dance for me", "Hold my gaze, no laughing"]],
+["What gets you in the mood?", ["A slow kiss", "Good music", "A naughty message", "You, just standing there"]],
+["When do you think of me most?", ["First thing in the morning", "Last thing at night", "In the middle of lunch", "In the shower"]],
+["What's in our midnight snack?", ["Toast and butter", "Ice cream, one spoon", "Leftovers in bed", "Each other"]],
+["Pick our film night", ["Romantic comedy", "Something beautiful and slow", "We pick for an hour", "We miss the ending anyway"]],
+["What do you steal from me first?", ["Your hoodie", "The duvet", "Kisses", "The best bite"]],
+["How do you say sorry best?", ["A big hug", "A home-cooked meal", "A silly face", "In bed"]],
+["What's the most romantic thing to do in the rain?", ["Share one umbrella", "Kiss in the middle of it", "Run home laughing", "Stay in and warm up"]],
+["Pick a holiday for two", ["Beach and nothing to do", "City full of food", "Cabin with a fire", "Any hotel with a big bed"]],
+["What do we do with a hotel room?", ["Jump on the bed", "Room service in robes", "Admire the view, briefly", "Do not disturb"]],
+["Pick a love letter style", ["Long and poetic", "Short and filthy", "Full of jokes", "A drawing says it all"]],
+["Which touch do you love most?", ["Hand on my back", "Fingers in my hair", "Holding hands", "A squeeze where nobody sees"]],
+["What do you love about us?", ["We laugh so much", "We can talk for hours", "We feel like home", "The chemistry"]],
+["What's your cheekiest habit?", ["Staring at your lips", "Sending late-night messages", "Walking past you slowly", "Pretending I'm innocent"]],
+["Pick a truth", ["I practised my flirting", "I reread your messages", "I dream about you", "All of them"]],
+["What would you put on toast to seduce me?", ["Honey", "Chocolate spread", "Real butter, lots", "Forget the toast"]],
+["How long can you go without kissing me in person?", ["Ten seconds", "One minute", "Until the front door shuts", "I'm not even trying"]],
+["Which game would we play in the dark?", ["Hide and seek", "Guess the body part", "Truth or dare", "Whoever laughs first"]],
+["Pick what I'm cooking you in just an apron", ["Pancakes", "Pasta", "Steak", "Who's looking at the food?"]],
+["What's your secret move?", ["The slow smile", "The neck kiss", "The long hug that lingers", "Total silence and eye contact"]],
+["Good morning message. What do you want?", ["A sweet voice note", "A sleepy photo", "A cheeky photo", "\"I dreamed about you\""]],
+["How do you like your goodnight?", ["Soft and sleepy", "Falling asleep on the call", "One last joke", "One last naughty thought"]],
+["What do we do on a very long call?", ["Eat together", "Laugh at nothing", "Fall asleep on camera", "Things we don't tell anyone"]],
+["What should arrive in a surprise parcel?", ["Your T-shirt, unwashed", "Handwritten letter", "Favourite snacks", "Something lacy"]],
+["What happens at the airport?", ["I run at you", "I cry happily", "I hold up a silly sign", "A kiss that stops the queue"]],
+["How will we spend our first evening together?", ["Eating everything", "Talking all night", "Cuddled up in silence", "Not much talking"]],
+["What's the best thing about missing each other?", ["The reunion", "The messages", "The daydreams", "The build-up"]],
+["Which hour difference is the sexiest?", ["Your midnight, my evening", "My morning, your afternoon", "Any hour you're on camera", "Zero, side by side"]],
+["Pick a time zone treat", ["Breakfast with your dinner", "Your bedtime story", "Sunrise photos", "A wake-up call with benefits"]],
+["What do you wear for a video call?", ["Something cute", "Nice top, no trousers", "Pyjamas", "Less as the call goes on"]],
+["Pick our perfect Singapore night", ["Hawker centre feast", "Walk by the bay", "Rooftop and city lights", "Air con, bed, room service"]],
+["What do we share at the hawker centre?", ["Murtabak", "Chilli crab", "Satay", "One of everything"]],
+["How messy do we get with chilli crab?", ["Bib and gloves", "Fingers only", "You lick my fingers", "We need a shower after"]],
+["Pick a kopi order for me", ["Strong and dark", "Sweet and creamy", "Iced, it's hot in here", "Whatever you're having"]],
+["Pick a kiss spot in Singapore", ["Under the Supertrees", "By the Merlion", "On the cable car", "In the back of the taxi"]],
+["Pick our perfect London day", ["Market food and a stroll", "Cosy pub by the fire", "Museum, then cake", "Rainy window, warm bed"]],
+["Pick a kiss spot in London", ["On a bridge at night", "Top deck of the bus", "Under an umbrella", "In a photo booth"]],
+["What's the best way to warm up in London?", ["Tea and biscuits", "One big scarf for two", "Hot chocolate", "Body heat"]],
+["What's the best way to cool down in Singapore?", ["Ice kachang", "A long swim", "Cold shower together", "There's no cooling this down"]],
+["What do you order at afternoon tea?", ["All the scones", "Tiny sandwiches", "Extra cream, no questions", "You, to go"]],
+["Pick our first dish in our own kitchen", ["Curry", "Murtabak from scratch", "Roast dinner", "Eggs, very late in the morning"]],
+["What do we buy first for our home?", ["A huge bed", "A big dining table", "A squashy sofa", "A lock for the bedroom door"]],
+["How do we christen the new sofa?", ["Film marathon", "A long nap", "A very long kiss", "Don't ask"]],
+["Who gets which side of the bed?", ["I take the left", "I take the right", "I take the middle", "I sleep on you"]],
+["What will you love most about living together?", ["Waking up to you", "Cooking together", "Silly bedtime chats", "Pyjamas are optional"]],
+["Pick our bedroom mood", ["Fairy lights", "Crisp white sheets", "Lots of pillows", "Dim and dangerous"]],
+["What's our morning in the bathroom like?", ["Singing duets", "Fighting for the mirror", "Toothpaste kisses", "Sharing the shower to save water"]],
+["What do you hang on our wall?", ["A painting you made", "Photos of us", "A map of our trips", "A mirror, wink"]],
+["Pick a chore that could turn romantic", ["Making the bed", "Washing up together", "Hanging the laundry", "Reaching the top shelf"]],
+["What's your breakfast in bed order?", ["Pancakes and berries", "Eggs and toast", "Just coffee and cuddles", "I am the breakfast"]],
+["Pick a dessert that describes me", ["Warm chocolate cake", "Mango sticky rice", "Tiramisu", "Too hot to finish"]],
+["Pick the sexiest food", ["Oysters", "Chocolate", "Ripe mango", "Anything eaten off a fork you're holding"]],
+["Which food would you eat off me?", ["Whipped cream", "Honey", "Melted chocolate", "All of the above"]],
+["How spicy is your love?", ["Sweet chilli", "A slow burn", "Full sambal", "Call the fire brigade"]],
+["What do you do when I look good?", ["Stare", "Whistle", "Tell everyone", "Undress you with my eyes"]],
+["Pick a costume for a private party", ["Sailor", "Chef, apron only", "Superhero", "Just a bow"]],
+["What do you do if I say \"make me\"?", ["Laugh", "Raise one eyebrow", "Come closer", "You'll find out"]],
+["Who's in charge tonight?", ["Me", "You", "We take turns", "Whoever's on top"]],
+["Pick a word for our chemistry", ["Electric", "Cosy", "Dangerous", "Delicious"]],
+["What does your naughty side look like?", ["A little smile", "One raised eyebrow", "A very bold message", "You've met it"]],
+["What would you do with a feather?", ["Tickle you", "Write you a poem", "Tease you very slowly", "Wear it as a hat"]],
+["You lose a bet to me. What's the prize?", ["A long massage", "Breakfast in bed", "A kiss anywhere", "Clothes come off"]],
+["Pick a spin of the bottle rule", ["Kiss", "Compliment", "Secret", "Remove one item"]],
+["What do you do with one hour alone together?", ["Cuddle", "Talk nonsense", "Eat dessert", "Not waste a second"]],
+["What's your bedtime outfit?", ["Cute pyjamas", "Your T-shirt", "Something silky", "Fresh air"]],
+["Pick a slow evening", ["Candles and music", "Bath and robes", "Wine and secrets", "All three, in that order"]],
+["What makes you blush?", ["A sweet compliment", "A long look", "A naughty whisper", "Nothing, try me"]],
+["Which sound do you love most?", ["My giggle", "My sleepy voice", "My laugh at my own joke", "The one only you know"]],
+["What's your best talent in love?", ["Listening", "Making you laugh", "Remembering little things", "My hands"]],
+["How do I know you want me?", ["You go quiet", "You get cheeky", "You play with my hair", "You say it, loudly"]],
+["Pick a silly couple hobby", ["Pottery", "Salsa class", "Collecting fridge magnets", "Practising kissing"]],
+["Pick our couple superpower", ["Making everyone smile", "Finding the best food", "Reading each other's minds", "Making people say \"get a room\""]],
+["What's our love story called?", ["Worth Every Mile", "Bear With Me", "Extra Sauce", "Too Hot for the Plane"]],
+["What tiny thing makes your day?", ["Your good morning", "A silly photo", "A heart for no reason", "A message I can't open in public"]],
+["What do you do when I win a game?", ["Clap proudly", "Demand a rematch", "Kiss the winner", "Distract you next time"]],
+["What would you name a cocktail after us?", ["Sweet Trouble", "The Long Kiss", "Honey and Spice", "Room Key"]],
+["What do you do on our lazy holiday morning?", ["Croissants on the balcony", "Swim before anyone's up", "Sleep till noon", "Ignore the balcony completely"]],
+["Pick a cheeky photo to send me", ["A wink", "A bare shoulder", "Fresh from the shower", "That one's for your eyes only"]],
+["What's a perfect hug?", ["Lifted off the floor", "Long and silent", "From behind while cooking", "One with wandering hands"]],
+["What do you want whispered in the dark?", ["A secret", "A sweet dream", "A plan for tomorrow", "A plan for right now"]],
+["What makes us laugh most?", ["Funny voices", "Terrible dancing", "Private jokes", "Trying to be sexy"]],
+["What do we do in a photo booth?", ["Silly faces", "One sweet kiss", "One not so sweet kiss", "Forget the camera"]],
+["What does your ideal birthday include?", ["Cake in bed", "A surprise trip", "All my favourite food", "Unwrapping you"]],
+["How do you like your romance?", ["Sweet", "Silly", "Slow", "All night"]],
+["Pick a rule for our home", ["Kiss before leaving", "Dessert every day", "Dance once a day", "No clothes on Sundays"]]
 ],
 // w: you both pick Bear or Kitten, and you score together if you agree
 w: [
@@ -694,12 +906,60 @@ w: [
 "Who would name the vacuum cleaner?",
 "Who would order for the whole table?",
 "Who would hold a grudge against a pigeon?",
-"Who would be first to say sorry?"
+"Who would be first to say sorry?",
+"Who would eat dessert before dinner?",
+"Who would get told off in a museum?",
+"Who would talk to the fridge?",
+"Who would win an argument with a parrot?",
+"Who would pack for a weekend like it's a month?",
+"Who would trip over nothing and blame the floor?",
+"Who would cry chopping onions, dramatically?",
+"Who would sneak a cat into a hotel?",
+"Who would get the giggles in total silence?",
+"Who would claim they're \"not hungry\" and then eat your chips?",
+"Who would rearrange the furniture at midnight?",
+"Who would make friends with the scary dog?",
+"Who would bring a snack to a restaurant?",
+"Who would get stuck in a jumper?",
+"Who would be the loudest at a cooking class?",
+"Who gives the better cuddles?",
+"Who's the bigger flirt?",
+"Who kisses first at the airport?",
+"Who's the naughty one?",
+"Who says \"I love you\" more?",
+"Who takes longer to get ready for a date?",
+"Who'd win a kissing competition?",
+"Who's the big spoon?",
+"Who falls asleep on the call first?",
+"Who sends the cheekier messages?",
+"Who's better at massages?",
+"Who gets the giggles at the worst romantic moment?",
+"Who makes the first move?",
+"Who steals the duvet?",
+"Who's the better cook for a date night?",
+"Who would wear less around the house?",
+"Who has the better bum?",
+"Who's more ticklish?",
+"Who dances better in the kitchen?",
+"Who'd last longer in a no-kissing challenge?",
+"Who blushes more easily?",
+"Who's more romantic?",
+"Who has the dirtier mind?",
+"Who'd suggest skipping dessert to go home?",
+"Who has the sexier voice?",
+"Who would eat more murtabak?",
+"Who's the bigger softie?",
+"Who'd plan the better surprise?",
+"Who looks better in the other one's shirt?",
+"Who's on top of things? And the other thing?"
 ]};
+
+// Only the warm set is dealt now: everything from these positions on, plus the older cheerful ones named below.
+window.WARM = { from: { t: 60, p: 131, w: 45 }, keep: ["Pick your breakfast for ever", "Your dream kitchen has one silly extra", "What kind of cat would you be?", "Which room would you spend the whole budget on?", "Pick a dessert to live inside", "Pick a pet with a job", "Choose a sofa", "What's your karaoke style?", "Pick your street food", "What's your cake strategy?", "How do you order in a new restaurant?", "Pick a drink that sums you up", "Pick one ridiculous thing for the living room", "What does your dream bath have?", "Pick a front door", "You're on holiday. What's first?", "What's your dance move?", "What wins you over at once?", "Pick a tiny pet", "Midnight, fridge door open. What are you eating?", "Who would start a dance floor at a wedding?", "Who takes longer to choose from a menu?", "Who would order for the whole table?", "Who would win a pillow fight?", "Who would adopt six cats by accident?", "Who would be recognised by staff at the bakery?"] };
 </script>
 <script>(() => {
 const $ = id => document.getElementById(id), ROUNDS = 10, MARK = [0, 1, 3], MARKS = ['Not even close', 'Close enough', 'Spot on'];
-const FACES = [['laugh', 'Ha ha!'], ['love', 'Aww'], ['shock', 'What?!'], ['grump', 'Rude']];
+const FACES = [['laugh', 'Ha ha!'], ['love', 'Aww'], ['shock', 'Oh my!'], ['wink', 'Cheeky']];
 const store = {
   get(k) { try { return JSON.parse(localStorage.getItem('wwys-' + k)); } catch { return null; } },
   set(k, v) { try { localStorage.setItem('wwys-' + k, JSON.stringify(v)); } catch {} }
@@ -726,11 +986,11 @@ function mascot(who, mood) {
     win: '<path d="M28 63q6-9 12 0M60 63q6-9 12 0" fill="none"/>',
     laugh: '<path d="M28 55l11 5l-11 5M72 55l-11 5l11 5" fill="none"/><path d="M22 66q-7 8-2 11q5 1 5-5zM78 66q7 8 2 11q-5 1-5-5z" fill="#83a598" stroke-width="2"/>',
     love: heart(34) + heart(66), shock: dots(8),
-    grump: '<path d="M26 51l14 6M74 51l-14 6" fill="none"/>' + dots(4.5)
+    wink: `<circle cx="34" cy="60" r="6" fill="${INK}" stroke="none"/><circle cx="36" cy="57.500" r="2.200" fill="#fff" stroke="none"/><path d="M59 61q7-8 14 0M57 47q8-6 16-1" fill="none"/>`
   }[mood] || dots(6);
   const mouth = {
     win: '<path d="M44 72q6 12 12 0z" fill="#9d0006"/>', laugh: '<path d="M39 71h22q-2 17-11 17t-11-17z" fill="#9d0006"/>',
-    shock: '<ellipse cx="50" cy="78" rx="6" ry="8" fill="#9d0006"/>', grump: '<path d="M43 79q7-7 14 0" fill="none"/>'
+    shock: '<ellipse cx="50" cy="78" rx="6" ry="8" fill="#9d0006"/>', wink: '<path d="M41 72q9 10 18-2" fill="none"/><path d="M48 77q1 9 5 8q5-1 3-10z" fill="#fb4934" stroke-width="2.500"/>'
   }[mood] || '<path d="M43 71q3.500 5 7 0q3.500 5 7 0" fill="none"/>';
   return `<svg viewBox="0 0 100 100" aria-hidden="true"><g stroke="${INK}" stroke-width="3.500" stroke-linejoin="round" stroke-linecap="round">${ears}<ellipse cx="50" cy="64" rx="36" ry="29" fill="${fur}"/>${extra}${eyes}${mouth}</g>${mood === 'laugh' ? '' : '<g fill="#e8806a"><ellipse cx="24" cy="73" rx="6" ry="4"/><ellipse cx="76" cy="73" rx="6" ry="4"/></g>'}</svg>`;
 }
@@ -743,13 +1003,14 @@ const both = r => r.a[0] !== null && r.a[1] !== null;
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 const blank = q => ({ q, a: [null, null], g: [null, null], x: [null, null], e: [null, null] });
 function draw(used, t, n) {     // unused questions first; start again once they run out
-  const all = Q[t].map((_, i) => t + i), left = shuffle(all.filter(q => !used.includes(q)));
+  const all = Q[t].map((q, i) => i >= WARM.from[t] || WARM.keep.includes(t === 'p' ? q[0] : q) ? t + i : '').filter(Boolean), left = shuffle(all.filter(q => !used.includes(q)));
   if (left.length < n) { const again = shuffle(all.filter(q => !left.includes(q))); for (const q of again) { const k = used.indexOf(q); if (k >= 0) used.splice(k, 1); } left.push(...again); }
   const got = left.slice(0, n); used.push(...got); return got;
 }
 function deal(used) {
-  const p = draw(used, 'p', 3), w = draw(used, 'w', 2), t = draw(used, 't', 5);
-  return [p[0], ...shuffle([...t.slice(1), p[1], p[2], ...w]), t[0]].map(blank);
+  // All taps. About one game in ten hides a single written question, so roughly 1 in 100.
+  const t = Math.random() < .1 ? draw(used, 't', 1) : [], w = draw(used, 'w', 2), p = draw(used, 'p', 8 - t.length);
+  return [p[0], ...shuffle([...p.slice(1), ...w, ...t])].map(blank);
 }
 const newRoom = names => { const used = []; return { k: 'say', names, wins: [0, 0], n: 1, used, r: deal(used) }; };
 function gained(r, s) {         // points for seat s in one round; null while undecided
@@ -790,6 +1051,7 @@ function received(v) {
   if (!v) return toast("Can't find that game. Ask for a fresh invite.");
   let d; try { d = JSON.parse(v.s); } catch { return toast('That game looks damaged.'); }
   if (d.k !== 'say') return toast('That invite belongs to a different game.');
+  if (d.r.some(r => !find(r.q))) return toast('This phone has an older copy of the game. Refresh the page.');
   room = d; rev = v.m; if (!busy) render();
 }
 function join(gameId, mySeat) {
@@ -804,7 +1066,7 @@ async function share(data, copied) {
   if (navigator.share) { try { await navigator.share(data); return; } catch (e) { if (e.name === 'AbortError') return; } }
   try { await navigator.clipboard.writeText(data.url || data.text); toast(copied); } catch { toast("Your browser wouldn't copy that."); }
 }
-const invite = () => share({ title: 'What Would You Say?', text: 'I have some very serious questions for you.', url: location.href.split('#')[0] + `#g=${id}&s=${them()}` }, 'Invite link copied');
+const invite = () => share({ title: 'What Would You Say?', text: 'I have some very cheeky questions for you.', url: location.href.split('#')[0] + `#g=${id}&s=${them()}` }, 'Invite link copied');
 function localTurn() {          // one phone: stay with this player until they have nothing left to do
   if (['wait', 'end'].includes(step(room, seat).do) && step(room, 1 - seat).do !== 'wait' && !over(room)) { seat = 1 - seat; covered = true; shown = ''; }
 }
@@ -823,8 +1085,9 @@ function allAnswers() {
 }
 $('menu').onclick = () => dialog(el('h2', '', 'Menu'), el('p', '', room ? `Games won: ${room.names[0]} ${room.wins[0]}, ${room.names[1]} ${room.wins[1]}` : ''),
   button('Close', close, true), room && button('See our answers', allAnswers), room && mode === 'online' && button('Send the invite link', invite),
+  room && !over(room) && button('Start ten new questions', () => { const n = room.n; dialog(el('h2', '', 'Start ten new questions?'), el('p', '', "This drops the current round for both of you. Your games-won tally stays."), button('Yes, new questions', () => { close(); commit(d => { if (d.n !== n) return false; d.n++; d.r = deal(d.used); }); }, true), button('No, keep playing', close)); }),
   button('How it works', () => dialog(el('h2', '', 'How it works'), el('p', '', 'You both answer the same question in secret and guess what the other one said. When you have both answered, everything is revealed.'),
-    el('p', '', 'Written answers: you decide how close their guess was. Spot on is 3 points and close enough is 1. Pick-one questions: a right guess is 2. Bear or Kitten questions: you both get 1 if you agree.'), button('Got it', close, true))),
+    el('p', '', 'Pick-one questions: a right guess is 2 points. Bear or Kitten questions: you both get 1 if you agree. Very rarely there is a written one: you decide how close their guess was, up to 3 points.'), button('Got it', close, true))),
   button('Leave to start screen', () => { close(); show('home'); }));
 
 /* ---------- the game screen ---------- */
@@ -870,7 +1133,7 @@ function answer(r, i) {
   const keep = () => { store.set(name, mine); go.disabled = !ready(); };
   const ok = v => typeof v === 'number' || !!clean(v || ''), ready = () => ok(mine.a) && (t === 'w' || ok(mine.g));
   const field = (k, label) => {
-    if (t === 't') { const x = el('textarea'); x.maxLength = 90; x.value = mine[k] || ''; x.placeholder = k === 'a' ? 'Be honest. Or be funny.' : 'What did they say?'; x.setAttribute('aria-label', label); x.oninput = () => { mine[k] = x.value; keep(); }; return x; }
+    if (t === 't') { const x = el('textarea'); x.maxLength = 90; x.value = mine[k] || ''; x.placeholder = k === 'a' ? 'Be sweet. Or be cheeky.' : 'What did they say?'; x.setAttribute('aria-label', label); x.oninput = () => { mine[k] = x.value; keep(); }; return x; }
     const o = el('div', 'opts' + (t === 'w' ? ' two' : '')); o.setAttribute('role', 'group'); o.setAttribute('aria-label', label);
     (t === 'w' ? room.names : find(q)[1]).forEach((text, v) => { const b = el('button', 'opt'); if (t === 'w') b.append(svg(mascot(v, 'happy'))); b.append(text); b.setAttribute('aria-pressed', mine[k] === v);
       b.onclick = () => { mine[k] = v; [...o.children].forEach((c, j) => c.setAttribute('aria-pressed', j === v)); keep(); }; o.append(b); });
@@ -885,11 +1148,11 @@ function answer(r, i) {
   if (t === 'w') add(box, el('p', 'mid', 'You both score if you agree.'), field('a', 'Your pick'));
   else add(box, who(me(), 'Your answer'), field('a', 'Your answer'), who(them(), `What will ${other} say?`), field('g', `Your guess for ${other}`));
   add(box, go);
-  if (r.a[them()] === null) { const sw = el('button', 'link', 'Different question, please'); sw.onclick = () => commit(d => { const z = d.r[i]; if (d.n !== n || z.q !== q || z.a.some(v => v !== null)) { toast(`Too late, ${other} has answered it`); return false; } d.r[i] = blank(draw(d.used, t, 1)[0]); }); box.append(sw); }
+  if (r.a[them()] === null) { const sw = el('button', 'link', 'Different question, please'); sw.onclick = () => commit(d => { const z = d.r[i]; if (d.n !== n || z.q !== q || z.a.some(v => v !== null)) { toast(`Too late, ${other} has answered it`); return false; } d.r[i] = blank(draw(d.used, t === 't' ? 'p' : t, 1)[0]); }); box.append(sw); }
   return [recap(i - 1), box];
 }
 function tagFor(r, s) {         // how seat s's guess went
-  if (type(r) === 'p') return r.g[s] === r.a[1 - s] ? ['good', 'Right! +2'] : ['', 'Wrong'];
+  if (type(r) === 'p') return r.g[s] === r.a[1 - s] ? ['good', 'Right! +2'] : ['', 'Not this time'];
   const x = r.x[1 - s]; return x === null ? ['', `${room.names[1 - s]} is still judging`] : [['', 'near', 'good'][x], MARKS[x] + (MARK[x] ? ` +${MARK[x]}` : '')];
 }
 function markSeen(r) { const t = $('mytag'); if (t) { const [c, x] = tagFor(r, me()); t.className = 'tag ' + c; t.textContent = x; } }
@@ -900,7 +1163,7 @@ function react(r, i) {
   const box = add(el('div', 'box'), ...title(r)), later = (e, k) => { e.classList.add('pop'); e.style.animationDelay = k * .35 + 's'; return e; };
   if (t === 'w') {
     const same = r.a[0] === r.a[1];
-    add(box, later(bubble(B), 1), later(bubble(A, true), 2), later(add(el('p', 'mid'), el('span', 'tag ' + (same ? 'good' : ''), same ? 'You agree! +1 each' : "You don't agree. Discuss.")), 3));
+    add(box, later(bubble(B), 1), later(bubble(A, true), 2), later(add(el('p', 'mid'), el('span', 'tag ' + (same ? 'good' : ''), same ? 'You agree! +1 each' : "Two different ideas. Discuss, closely.")), 3));
   } else add(box, later(bubble(B), 1), later(guess(A, 'mytag'), 2), later(bubble(A, true), 3), later(guess(B), 4));
   const row = (cls, items, k) => { const w = el('div', cls); items.forEach(([label, pic], v) => { const b = el('button'); if (pic) b.append(svg(mascot(A, pic))); b.append(label); b.setAttribute('aria-pressed', false);
     b.onclick = () => { pick[k] = v; [...w.children].forEach((c, j) => c.setAttribute('aria-pressed', j === v)); go.disabled = pick.e === null || (t === 't' && pick.x === null); }; w.append(b); }); return w; };
@@ -920,15 +1183,15 @@ function wait(r, i) {
   add(box, add(el('div', 'big'), svg(mascot(them(), 'sleep'))), el('h2', '', r ? `Over to ${other}` : `${other} has the last word`));
   if (r) add(box, el('p', 'mid', `You said “${said(r, r.a[me()])}”. The reveal happens as soon as ${other} answers.`));
   else add(box, el('p', 'mid', `Final scores come once ${other} has finished.`));
-  if (mode === 'online') add(box, button(room.n === 1 && i === 0 ? 'Send the invite' : `Nudge ${other}`, invite, true));
+  if (mode === 'online') add(box, button(`Send ${other} the link again`, invite, true));
   add(box, button('See our answers', allAnswers));
   return [recap(i - 1), box];
 }
 function end() {
   const d = room, sc = [score(d, 0), score(d, 1)], w = sc[0] === sc[1] ? -1 : sc[0] > sc[1] ? 0 : 1, n = d.n;
   const hits = d.r.reduce((k, r) => k + (type(r) === 'w' ? (r.a[0] === r.a[1] ? 2 : 0) : [0, 1].filter(s => gained(r, s) > 0).length), 0), pc = Math.round(hits * 5);
-  const verdict = pc >= 80 ? 'Basically one person.' : pc >= 60 ? 'Suspiciously good. Have you been reading diaries?' : pc >= 40 ? 'Not bad. Some surprises left.' : pc >= 20 ? 'Have you two met?' : 'Total strangers. How exciting.';
-  const pics = el('div', 'duo'); pics.innerHTML = w < 0 ? mascot(0, 'win') + mascot(1, 'win') : mascot(w, 'win') + mascot(1 - w, 'grump');
+  const verdict = pc >= 80 ? 'Basically one person.' : pc >= 60 ? 'Wonderfully in tune.' : pc >= 40 ? 'Lovely, with a few surprises left.' : pc >= 20 ? 'Plenty left to discover. Lucky you.' : 'So much still to explore. Start tonight.';
+  const pics = el('div', 'duo'); pics.innerHTML = w < 0 ? mascot(0, 'win') + mascot(1, 'win') : mascot(w, 'win') + mascot(1 - w, 'love');
   const box = add(el('div', 'box'), pics, el('h2', '', w < 0 ? "It's a draw!" : `${d.names[w]} wins!`), el('p', 'mid', `${d.names[0]} ${sc[0]}, ${d.names[1]} ${sc[1]}`),
     el('p', 'mid', `You read each other's minds ${pc}% of the time. ${verdict}`), el('p', 'mid', `Games won: ${d.names[0]} ${d.wins[0]}, ${d.names[1]} ${d.wins[1]}`),
     button('Ten more questions', () => commit(d => { if (d.n !== n) return false; d.n++; d.r = deal(d.used); }), true), button('See our answers', allAnswers));
